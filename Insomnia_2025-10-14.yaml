@@ -1,0 +1,78 @@
+type: collection.insomnia.rest/5.0
+name: lojaEspricio
+meta:
+  id: wrk_c28bb095def1484d8627bcf5db213131
+  created: 1760441336862
+  modified: 1760441336862
+  description: ""
+collection:
+  - url: localhost:8081/clientes
+    name: New Request
+    meta:
+      id: req_225beecd1aef4a26ba6b7398f255a9dd
+      created: 1760441352285
+      modified: 1760442209894
+      isPrivate: false
+      description: ""
+      sortKey: -1760441352285
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nomeCliente": "Beatriz",
+        	"cpfCliente": "49089499806"
+        }
+    parameters:
+      - id: pair_ab6caf0756864dcead939435deef1ffe
+        name: ""
+        value: ""
+        description: ""
+        disabled: false
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: localhost:8081/clientes
+    name: New Request
+    meta:
+      id: req_ef4e82237b4e41229b60b7cc628e6d88
+      created: 1760446211237
+      modified: 1760446214424
+      isPrivate: false
+      description: ""
+      sortKey: -1760446211237
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.6.1
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_5044162a2481da11fdf2df0a252d177d3fd0d582
+    created: 1760441336906
+    modified: 1760441336906
+environments:
+  name: Base Environment
+  meta:
+    id: env_5044162a2481da11fdf2df0a252d177d3fd0d582
+    created: 1760441336898
+    modified: 1760441336898
+    isPrivate: false
